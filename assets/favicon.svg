@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ade Krisna Damastian favicon">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="6" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2a1d16"/>
+      <stop offset="0.52" stop-color="#111014"/>
+      <stop offset="1" stop-color="#4a2b1a"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="14" y1="14" x2="50" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff3cf"/>
+      <stop offset="0.52" stop-color="#ffd27a"/>
+      <stop offset="1" stop-color="#b97838"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <path d="M12 4h40l8 8v40l-8 8H12l-8-8V12z" fill="url(#bg)"/>
+  <path d="M13 6h38l7 7v38l-7 7H13l-7-7V13z" fill="none" stroke="#ffd27a" stroke-opacity=".45" stroke-width="2"/>
+  <path d="M16 50 29 14h7l12 36h-8l-2.2-7H26.6L24 50zm13-14h6.8l-3.2-11h-.2z" fill="url(#mark)" filter="url(#glow)"/>
+  <path d="M36 21h8c7.4 0 12 4.6 12 12.4C56 41.2 51.3 46 44 46h-8v-7h7.4c3.2 0 5.2-2.1 5.2-5.6 0-3.4-2-5.4-5.2-5.4H36z" fill="#fff0cf" fill-opacity=".88"/>
+  <path d="M10 18h12M42 10h12M10 46h10M43 54h11" stroke="#8fc7d7" stroke-opacity=".45" stroke-width="2"/>
+</svg>

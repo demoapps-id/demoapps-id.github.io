@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ade Krisna Damastian</title>
+    <meta
+      name="description"
+      content="Personal cinematic anime GFX landing page for Ade Krisna Damastian, also known as Adelittle, a pentester-focused digital profile."
+    />
+    <meta name="author" content="Ade Krisna Damastian" />
+    <meta name="keywords" content="Ade Krisna Damastian, Adelittle, pentester, anime GFX, cybersecurity, personal portfolio" />
+    <meta name="theme-color" content="#15100e" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Adelittle" />
+    <meta property="og:title" content="Ade Krisna Damastian | Most Common Pentester" />
+    <meta
+      property="og:description"
+      content="Welcome, now you got me, stalker. A cinematic anime GFX profile for Ade Krisna Damastian."
+    />
+    <meta property="og:image" content="assets/ade-krisna-thumbnail.png" />
+    <meta property="og:image:alt" content="Anime GFX portrait of Ade Krisna Damastian as Adelittle" />
+    <meta property="og:locale" content="id_ID" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ade Krisna Damastian | Most Common Pentester" />
+    <meta
+      name="twitter:description"
+      content="A cinematic anime GFX landing page for Ade Krisna Damastian, also known as Adelittle."
+    />
+    <meta name="twitter:image" content="assets/ade-krisna-thumbnail.png" />
+    <link rel="canonical" href="./" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="shortcut icon" href="assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="image" href="assets/zenoro-hero.png" />
+    <link rel="preload" as="image" href="assets/ade-krisna-thumbnail.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Rajdhani:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="scene" aria-label="Ade Krisna Damastian landing page">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/zenoro-hero.png" alt="" />
+      </div>
+
+      <div class="color-grade" aria-hidden="true"></div>
+      <div class="light-leak leak-a" aria-hidden="true"></div>
+      <div class="light-leak leak-b" aria-hidden="true"></div>
+      <div class="scanlines" aria-hidden="true"></div>
+      <div class="film-grain" aria-hidden="true"></div>
+      <canvas id="particles" aria-hidden="true"></canvas>
+
+      <nav class="topbar" aria-label="Navigasi utama">
+        <div class="nav-links">
+          <a href="#work">Work</a>
+          <a href="#profile">Profile</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <section class="hero-copy">
+        <p class="kicker">Most Common Pentester</p>
+        <h1 data-text="Ade Krisna Damastian">Ade Krisna Damastian</h1>
+        <p class="tagline">
+          Welcome, now you got me, stalker. Want to know me, or just collecting
+          clues like you found something important?
+        </p>
+
+        <div class="actions">
+          <a class="button primary" href="#work">Instagram</a>
+          <button class="button ghost music-toggle" type="button">Play Music</button>
+        </div>
+
+        <div class="music-panel" aria-label="Audio spectrum">
+          <canvas id="spectrum" aria-hidden="true"></canvas>
+          <span>Love Me Not - Ravyn Lenae</span>
+        </div>
+
+        <div class="meta-row">
+          <div class="stats" aria-label="Profil singkat">
+            <span><strong>01</strong> Work</span>
+            <span><strong>02</strong> Learn</span>
+            <span><strong>03</strong> Game</span>
+          </div>
+
+          <aside class="hud" aria-label="Adelittle status">
+            <span>ADELITTLE</span>
+            <strong>ONLINE</strong>
+          </aside>
+        </div>
+      </section>
+
+      <audio id="track" preload="metadata" src="assets/love-me-not-ravyn-lenae.mp3"></audio>
+      <div class="cursor-arrow" aria-hidden="true"></div>
+      <div class="cursor-trails" aria-hidden="true"></div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
